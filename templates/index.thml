@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Vision Surveillance</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Secure Vision: AI-Enabled Facial Recognition Surveillance</h1>
+    <div>
+        <img src="{{ url_for('video_feed') }}" width="800" />
+    </div>
+</body>
+</html>
